@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Faith Richu Mukami | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-alt: #020617;
+      --card: #1f2937;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.1);
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1e293b, #020617);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 16px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 32px;
+    }
+    .intro {
+      max-width: 640px;
+    }
+    .name {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .tagline {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .contact-block {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      min-width: 260px;
+    }
+    .contact-block div + div { margin-top: 4px; }
+    .chip {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--accent-soft);
+      background: rgba(15,23,42,0.8);
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    section {
+      margin-bottom: 32px;
+      padding: 20px 18px;
+      background: rgba(15,23,42,0.9);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 40px rgba(15,23,42,0.85);
+    }
+    h2 {
+      font-size: 1.1rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .section-body { font-size: 0.96rem; }
+
+    ul { list-style: none; padding-left: 0; }
+    .two-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px 32px;
+    }
+    .pill-list span {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--text);
+      font-size: 0.8rem;
+      margin: 4px 4px 0 0;
+    }
+
+    .item {
+      margin-bottom: 16px;
+    }
+    .item:last-child { margin-bottom: 0; }
+    .item-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px;
+      font-size: 0.95rem;
+    }
+    .item-title { font-weight: 600; }
+    .item-meta { color: var(--muted); font-size: 0.85rem; }
+    .item-org { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+    .item ul { margin-top: 6px; padding-left: 16px; list-style: disc; }
+    .item li { margin-bottom: 4px; }
+
+    .ref {
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+    }
+    .ref strong { display: block; }
+
+    @media (min-width: 768px) {
+      .page { padding-top: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="intro">
+        <div class="name">Faith Richu Mukami</div>
+        <p class="tagline">
+          BSc. Mathematics & Computer Science student | Aspiring Data Analyst & Software Developer
+        </p>
+        <span class="chip">Open to internships & entry-level opportunities</span>
+      </div>
+      <div class="contact-block">
+        <div><strong>Locations:</strong> Nairobi &amp; Molo, Kenya</div>
+        <div><strong>Phone:</strong> 0113 989 294 / 0714 014 209</div>
+        <div><strong>Email:</strong> <a href="mailto:richufaith955@gmail.com">richufaith955@gmail.com</a></div>
+        <div><strong>Alt Email:</strong> <a href="mailto:salvecarpe2017@gmail.com">salvecarpe2017@gmail.com</a></div>
+        <div><strong>LinkedIn:</strong> FAITH MUKAMI</div>
+        <div><strong>GitHub:</strong> <a href="https://github.com/Skarpia" target="_blank">Skarpia</a></div>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="section-body">
+        I am a motivated fourth-year BSc. Mathematics and Computer Science student at
+        Jomo Kenyatta University of Agriculture and Technology, with a strong passion
+        for problem solving, data analysis and technology. I have hands-on experience
+        from academic projects and industry attachments in data processing, web
+        development and IT infrastructure. I am seeking an internship or entry-level
+        opportunity where I can apply my technical and analytical skills, contribute
+        to real-world solutions and continue growing professionally.
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="section-body two-cols">
+        <div>
+          <strong>Technical</strong>
+          <div class="pill-list">
+            <span>Python</span>
+            <span>R</span>
+            <span>SQL</span>
+            <span>HTML &amp; CSS</span>
+            <span>PHP (basic)</span>
+            <span>Node.js (basic)</span>
+            <span>Microsoft Excel</span>
+            <span>Power BI</span>
+            <span>Tableau</span>
+            <span>Internet networks</span>
+            <span>System support &amp; troubleshooting</span>
+          </div>
+        </div>
+        <div>
+          <strong>Mathematical &amp; Analytical</strong>
+          <div class="pill-list">
+            <span>Statistical modelling</span>
+            <span>Data analysis</span>
+            <span>Probability theory</span>
+            <span>Linear algebra</span>
+          </div>
+          <strong style="display:block; margin-top:8px;">Soft Skills</strong>
+          <div class="pill-list">
+            <span>Leadership</span>
+            <span>Team collaboration</span>
+            <span>Adaptability</span>
+            <span>Financial management</span>
+            <span>Communication</span>
+            <span>Presentation &amp; documentation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="section-body">
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">BSc. Mathematics &amp; Computer Science</div>
+            <div class="item-meta">Jomo Kenyatta University of Agriculture and Technology</div>
+          </div>
+          <div class="item-meta">Expected completion: 2025</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Certificate in Computer Packages</div>
+          <div class="item-meta">Baraka Agricultural College</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Kenya Certificate of Secondary Education (KCSE)</div>
+          <div class="item-meta">Pangani Girls’ School</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="section-body">
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">Data Assistant (Attachment)</div>
+            <div class="item-meta">May 2024 – July 2024</div>
+          </div>
+          <div class="item-org">Kenya Power and Lighting Company (KPLC) – Nairobi</div>
+          <ul>
+            <li>Supported data entry and validation for customer records and electricity consumption reports.</li>
+            <li>Collaborated with the IT department to clean and analyze datasets for reporting and decision making.</li>
+            <li>Prepared and presented summary reports that improved visibility into operational performance.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">IT Engineering Intern</div>
+            <div class="item-meta">December 2025 – Present</div>
+          </div>
+          <div class="item-org">JHUB Africa – Jomo Kenyatta University of Agriculture and Technology</div>
+          <ul>
+            <li>Purpose-driven IT Engineering intern with hands-on experience in research, data collection, and end-to-end software development.</li>
+            <li>Collaborating with cross-functional teams to design and implement scalable digital solutions, including IoT-enabled applications.</li>
+            <li>Translating real-world problems into technical solutions using analytical and problem-solving skills.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">Information Technology and Infrastructure (Attachment)</div>
+            <div class="item-meta">June 2025 – September 2025</div>
+          </div>
+          <div class="item-org">Kenya Trade Networks Agency (KENTRADE) – Upper Hill, Nairobi</div>
+          <ul>
+            <li>Assisted the IT &amp; Infrastructure team in supporting organizational technology operations.</li>
+            <li>Gained hands-on experience in network infrastructure, system support, and troubleshooting.</li>
+            <li>Supported end-users, helped maintain network devices and participated in routine system checks, hardware setup and software updates.</li>
+            <li>Contributed to documenting IT processes, resolving technical issues, and ensuring smooth day-to-day IT operations within the department.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">Caterer &amp; Finance Head (Part-time)</div>
+            <div class="item-meta">April 2023 – September 2023</div>
+          </div>
+          <div class="item-org">Olive Caterers &amp; Royal Palm Caterers – Molo, Nakuru</div>
+          <ul>
+            <li>Managed catering operations and supervised a team of 10+ staff during large-scale events.</li>
+            <li>Oversaw financial planning, budgeting and expense tracking to maintain profitability.</li>
+            <li>Analyzed financial data to identify cost-saving opportunities and optimize resource allocation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="section-body">
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">In-Admission Church System</div>
+            <div class="item-meta">May – September 2023</div>
+          </div>
+          <div class="item-org">HTML, CSS, PHP, Node.js</div>
+          <ul>
+            <li>Built a church admission/registration system to manage member information and records.</li>
+            <li>Implemented basic CRUD functionality and user-friendly interfaces for administrators.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">Student Performance Prediction (Machine Learning)</div>
+            <div class="item-meta">December 2023</div>
+          </div>
+          <ul>
+            <li>Developed a machine learning model to predict student performance using academic and demographic data.</li>
+            <li>Applied data preprocessing, feature selection and model evaluation techniques.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">Personal Portfolios</div>
+            <div class="item-meta">January 2025</div>
+          </div>
+          <ul>
+            <li>Designed and developed personal portfolio websites to showcase skills, experience and projects.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">Business Website</div>
+            <div class="item-meta">February 2025</div>
+          </div>
+          <div class="item-org">HTML, PHP, CSS</div>
+          <ul>
+            <li>Created a small business website with information pages and contact functionality.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">YLEARN – AI-Integrated Learning App</div>
+            <div class="item-meta">August 2025</div>
+          </div>
+          <ul>
+            <li>Contributed to an AI-powered learning application focused on more interactive learning for students.</li>
+            <li>Worked on integrating AI-assisted features and improving user experience.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies">
+      <h2>Hobbies &amp; Interests</h2>
+      <div class="section-body">
+        Swimming, writing articles, reading novels, research and dancing.
+      </div>
+    </section>
+
+    <section id="referees">
+      <h2>Referees</h2>
+      <div class="section-body">
+        <div class="ref">
+          <strong>Leah Njuguna</strong>
+          Olive Caterers<br />
+          Tel: 0710 133 916 – Molo, Nakuru
+        </div>
+        <div class="ref">
+          <strong>Kevin Sang</strong>
+          Kenya Power and Lighting Company (KPLC)<br />
+          Email: Sangkevin@gmail.com – Nairobi, Kenya
+        </div>
+        <div class="ref">
+          <strong>Mark Kiragu</strong>
+          ITI Manager, KENTRADE<br />
+          Tel: 0726 207 600 – Upper Hill, Nairobi
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
